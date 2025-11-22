@@ -1,0 +1,306 @@
+.settings-page{
+    display: flex;
+    margin-left: 60px;
+}
+
+aside{
+    flex:1;
+    background-color: var(--gray-950);
+    color: var(--gray-700);
+    border-right: 1px solid var(--gray-900);
+    display: flex;
+    flex-direction: column;
+}
+
+.main{
+    flex:3;
+    padding: 0;
+    background-color: var(--gray-1000);
+    padding-bottom: 30px;
+}
+
+.settings-subpage-menu {
+    border: none;
+    /*height: 50px;*/
+    text-align: left;
+    padding:16px;
+    background-color: inherit;
+    font-size: 16px;
+    color: var(--gray-300);
+}
+
+.settings-subpage-menu:hover {
+    cursor: pointer;
+    color: black;
+}
+
+.settings-subpage-menu.active {
+    background-color: var(--gray-900);
+    color: var(--gray-50);
+    transition: ease-in 0.1s;
+}
+
+.page-title{
+    background-color: var(--gray-1000);
+    font-size: 24px;
+    font-weight: 600;
+    padding: 16px;
+    color: var(--gray-50);
+    filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.2));
+
+}
+
+/* --- Edit Forms --- */
+/* Main form wrapper */
+.general-settings {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+/* Each section block (Profile, Address) */
+.settings-form {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.settings-form h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #1a1a1a;
+}
+
+.settings-form label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* Form layout rows */
+.form-row {
+    display: flex;
+    gap: 16px;
+}
+
+/* Inputs */
+.settings-form input,
+.settings-form textarea {
+    height: 40px;
+    border-radius: 999px;
+    padding: 0 16px;
+    border: 1px solid #ccc;
+    background-color: #f3f3f3;
+    color: #1a1a1a;
+    font-size: 14px;
+}
+
+.settings-form textarea {
+    height: 80px;
+    border-radius: 8px;
+    padding: 12px 16px;
+    resize: vertical;
+}
+
+/* Disabled fields */
+.settings-form input:disabled {
+    background-color: #eaeaea;
+    color: #999;
+}
+
+/* Inline buttons */
+.settings-form button[type="button"] {
+    background-color: #ffffff;
+    color: #1a1a1a;
+    padding: 8px 20px;
+    border: 1px solid #1a1a1a;
+    border-radius: 999px;
+    font-size: 14px;
+    width: fit-content;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.settings-form button[type="button"]:hover {
+    background-color: #f0f0f0;
+}
+
+/* Save button */
+.settings-form button[type="submit"] {
+    align-self: flex-end;
+    background-color: var(--green-500);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    height: 40px;
+    padding: 0 24px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    filter: drop-shadow(0px 2px 1px rgba(0, 0, 0, 0.2));
+}
+
+.settings-form button[type="submit"]:hover {
+    background-color: var(--green-300);
+}
+
+/* Logout & Delete buttons */
+.logout-btn,
+.delete-btn {
+    background: none;
+    border: none;
+    font-size: 14px;
+
+    cursor: pointer;
+    width: fit-content;
+    align-self: flex-start;
+    margin-left: 24px;
+}
+
+.logout-btn {
+    color: #d63b3b;
+    border: 1px solid #d63b3b;
+    border-radius: 999px;
+    padding: 8px 16px;
+}
+
+.logout-btn:hover {
+    background-color: #fce6e6;
+}
+
+.delete-btn {
+
+    color: #d63b3b;
+
+}
+
+.delete-btn:hover {
+    text-decoration: underline;
+}
+
+
+/* Password modal (already mostly correct, slight polish) */
+.password-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.password-modal {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 32px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: absolute;
+}
+
+.password-modal .close-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    font-size: 18px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #444;
+}
+
+.password-modal label {
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.password-modal input {
+    margin-bottom: 16px;
+    height: 40px;
+    border-radius: 999px;
+    padding: 0 16px;
+    border: 1px solid #ccc;
+    background-color: #f3f3f3;
+    color: #1a1a1a;
+    font-size: 14px;
+}
+
+.password-modal button[type="submit"] {
+    align-self: flex-end;
+    background-color: #2d8c4d;
+    color: white;
+    border: none;
+    border-radius: 999px;
+    height: 40px;
+    padding: 0 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.password-modal button[type="submit"]:hover {
+    background-color: #23713e;
+}
+
+.styled-button {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    padding: 8px 20px;
+    border: 1px solid #1a1a1a;
+    border-radius: 999px;
+    font-size: 14px;
+    text-align: center;
+    cursor: pointer;
+    width: fit-content;
+    transition: background-color 0.2s;
+}
+
+.styled-button:hover {
+    background-color: #f0f0f0;
+}
+
+.info-text {
+    margin: 0 24px 12px 24px;
+    padding: 12px;
+    font-size: 14px;
+    color: #636363;
+    background-color: #DBF4FA;
+    border-radius: 8px;
+}
+
+.settings-form select {
+
+    border-radius: 999px;
+    height: 40px;
+    padding: 0 16px;
+    background-color: #f3f3f3;
+    color: #636363;
+    border: 1px solid #c6c6c6;
+    outline: none;
+}
+
+.notice{
+    color: var(--gray-100);
+    font-size: 14px;
+}

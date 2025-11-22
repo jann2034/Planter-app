@@ -1,0 +1,124 @@
+.create-plant-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.create-plant-form {
+    background: var(--gray-1000, #1a1a1a);
+    padding: 40px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 600px;
+    color: var(--gray-100, #ffffff);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    font-size: 20px;
+    background: none;
+    border: none;
+    color: var(--gray-100, #f0f0f0);
+    cursor: pointer;
+}
+
+.create-plant-form h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.create-plant-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.create-plant-form label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 500;
+    color: var(--gray-200, #ddd);
+}
+
+.create-plant-form input[type="text"],
+.create-plant-form input[type="number"],
+.create-plant-form select,
+.create-plant-form textarea {
+    border-radius: 999px;
+    height: 50px;
+    padding: 0 20px;
+    background: var(--gray-950, #2a2a2a);
+    color: var(--gray-100, #fff);
+    border: 1px solid var(--gray-800, #444);
+    font-size: 16px;
+    outline: none;
+}
+
+.create-plant-form textarea {
+    border-radius: 20px;
+    height: 100px;
+    padding: 12px 20px;
+    resize: vertical;
+}
+
+.inline-field-group {
+    display: flex;
+    gap: 16px;
+    align-items: flex-end;
+}
+
+.unit-label {
+    display: flex;
+    flex-direction: column;
+}
+
+.submit-btn {
+    margin-top: 10px;
+    background-color: var(--green-500, #00c26e);
+    color: white;
+    border: none;
+    border-radius: 999px;
+    height: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: var(--green-400, #00a85c);
+}
+
+.plant-droplets {
+    display: flex;
+    gap: 6px;
+    margin: 8px 0;
+    align-items: center;
+}
+
+.droplet-shape {
+    width: 16px;
+    height: 22px;
+    background-color: var(--gray-700, #666);
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    /*transform: rotate(45deg);*/
+    opacity: 0.3;
+    transition: background-color 0.3s ease;
+}
+
+.droplet-shape.filled {
+    background-color: #60CDE7;
+    opacity: 1;
+}
